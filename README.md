@@ -14,6 +14,7 @@ Hands-on identity and access management labs built on a RHEL 10 environment mode
 | 1. [JML Automation](jml-lab/) | Joiner-Mover-Leaver lifecycle in Ansible against FreeIPA, least-privilege service account | Complete |
 | 2. [Identity Governance](iga-lab/) | Entra ID access packages, access reviews, Conditional Access; midPoint reconciliation with FreeIPA | Complete |
 | 3. [Privileged Access](pam-lab/) | HashiCorp Vault secrets, least-privilege policies, just-in-time SSH with one-time passwords | In progress |
+| 4. [Access Review](access-review-lab/) | 40-user quarterly Entra ID access review with separation of duties checks, remediation and an audit evidence package | Complete |
 
 The labs connect: the JML Leaver playbook disables the user in FreeIPA, removes group memberships, and revokes any outstanding Vault SSH leases, so offboarding closes both the identity and the privileged access path.
 
