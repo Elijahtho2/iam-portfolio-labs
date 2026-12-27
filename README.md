@@ -6,7 +6,7 @@ Hands-on identity and access management labs built on a RHEL 10 environment mode
 - **Gov-Admin**: Ansible controller, Splunk SIEM
 - **Gov-Auth**: FreeIPA identity provider, HashiCorp Vault
 - **Gov-App** (192.168.56.30): application server, SSH gated by Vault one-time passwords
-- **Cloud**: Microsoft Entra ID (P2) for governance labs
+- **Cloud**: Microsoft Entra ID (P2) for governance labs, Okta (Integrator Free Plan) for lifecycle, MFA and SSO
 
 ## Labs
 | Lab | Focus | Status |
@@ -15,6 +15,7 @@ Hands-on identity and access management labs built on a RHEL 10 environment mode
 | 2. [Identity Governance](iga-lab/) | Entra ID access packages, access reviews, Conditional Access; midPoint reconciliation with FreeIPA | Complete |
 | 3. [Privileged Access](pam-lab/) | HashiCorp Vault secrets, least-privilege policies, just-in-time SSH with one-time passwords | In progress |
 | 4. [Access Review](access-review-lab/) | 40-user quarterly Entra ID access review with separation of duties checks, remediation and an audit evidence package | Complete |
+| 5. [Okta](okta-lab/) | Group rules, MFA and app sign-in policies, SAML SSO, and a joiner-mover-leaver flow with System Log evidence | In progress |
 
 The labs connect: the JML Leaver playbook disables the user in FreeIPA, removes group memberships, and revokes any outstanding Vault SSH leases, so offboarding closes both the identity and the privileged access path.
 
