@@ -23,4 +23,4 @@ Nothing broke in this phase.
 - I typed the departments. In production they'd come from an HR system.
 
 ## Why it matters
-The created rules add automation to decrease the manual labor needed once an employee joins the company. As soon as the department is named the employee is added to the approprate group.
+The created rules add automation to decrease the manual labor needed once an employee joins the company. As soon as the department is named the employee is added to the appropriate group.
