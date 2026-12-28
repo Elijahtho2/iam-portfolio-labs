@@ -10,7 +10,7 @@ Covers the governance side of IAM in two environments: Microsoft Entra ID (P2) i
 | [Post 8: Access package](post8-access-package/) | Access requested through a catalog, approved by a designated approver, and expiring after 30 days |
 | [Post 9: Access review](post9-access-review/) | A monthly review of that access package, with decisions auto-applied when the review closes |
 | [Post C1: Conditional Access](post-c1-conditional-access/) | MFA and legacy-auth blocking policies tested in Report-only first, with a break-glass account excluded before enforcement |
-| [Post C2: Risk-based Conditional Access](post-c2-risk-based-ca/) | A user-risk policy, plus diagnosing a P2 licensing problem that blocked Identity Protection |
+| [Post C2: Risk-based Conditional Access](post-c2-risk-based-ca/) | A sign-in risk policy, plus diagnosing a P2 licensing problem that blocked Identity Protection |
 
 ## midPoint (on-prem)
 

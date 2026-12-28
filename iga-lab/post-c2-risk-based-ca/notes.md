@@ -2,17 +2,17 @@
 
 ## What I did
 - Created a third Conditional Access policy: **LAB-CA-Risk-Based-MFA**
-- Condition: User risk (configured to evaluate sign-ins for user risk level)
+- Condition: Sign-in risk (High, Medium); grant: Require multifactor authentication
 - Users: All users, including my own admin account (temporarily, for Report-only testing — same approach used for the first two policies)
 - Enable policy: Report-only
 
 ## Licensing note
 - Before this policy could even be configured, Identity Protection's risk-based conditions were completely unavailable — the license usage page showed 0 entitlement for Entra ID P2 despite an active subscription existing.
-- Root cause: the tenant's single purchased P2 seat was over-assigned to two users. Unassigning the extra license restored full Identity Protection functionality, confirmed by the New policy > User risk condition panel loading with real configuration options instead of a licensing block.
+- Root cause: the tenant's single purchased P2 seat was over-assigned to two users. Unassigning the extra license restored full Identity Protection functionality, confirmed by the New policy > risk conditions panel loading with real configuration options instead of a licensing block.
 - Worth including in the post — diagnosing a licensing/entitlement issue is a realistic day-one task for an IAM analyst, and it's a different skill than the CA config itself.
 
 ## What I validated
-- Confirmed the policy is correctly scoped (All users, User risk condition configured, Report-only) by reviewing the policy directly in the Conditional Access portal.
+- Confirmed the policy is correctly scoped (All users, Sign-in risk condition configured, Report-only) by reviewing the policy directly in the Conditional Access portal.
 - Checked ID Protection > Risky sign-ins for the last 7 days, with Risk state, Risk level (real-time), and Risk level (aggregate) all set to their broadest possible values (High, Medium, Low / all states).
 - Result: **No results.** Identity Protection has not flagged a single sign-in as risky, at any risk level, in this tenant.
 - Also reviewed the Detection type(s) filter list to confirm the full range of signals Identity Protection is capable of evaluating (anonymous IP address, atypical travel, anomalous token, password spray, leaked credentials, unfamiliar sign-in properties, and others) — none have been triggered.
