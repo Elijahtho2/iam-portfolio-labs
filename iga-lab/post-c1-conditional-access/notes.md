@@ -27,6 +27,9 @@ Microsoft is known to protect its own admin tooling from being broken by
 legacy-auth blocks. Genuine validation would require real IMAP/POP/EAS
 traffic against a licensed mailbox, unavailable in this lab tenant.
 
+Note: policy target resources were not re-verified after the Entra ID P2
+trial lapsed, so this remains an unconfirmed theory.
+
 ### Why this matters
 A policy being correctly configured and a policy being provably triggered
 in testing are two different claims. Knowing what a test actually proved —
